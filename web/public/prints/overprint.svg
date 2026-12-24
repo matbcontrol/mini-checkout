@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Overprint</title>
+  <path fill="#F0EFEA" d="M0 0h600v800H0z"/>
+  <path fill="#F2B52E" d="M70 0h110v600h-110zM245 130h110v670h-110zM420 0h110v600h-110z"/>
+  <path fill="#1F47A3" d="M0 170h395v90h-395zM205 320h395v90h-395zM0 470h600v90h-600zM205 640h395v90h-395z"/>
+  <path fill="#1E7D62" d="M70 170h110v90h-110zM70 470h110v90h-110zM245 170h110v90h-110zM245 320h110v90h-110zM245 470h110v90h-110zM245 640h110v90h-110zM420 320h110v90h-110zM420 470h110v90h-110z"/>
+</svg>

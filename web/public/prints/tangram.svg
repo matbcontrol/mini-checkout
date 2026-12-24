@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Tangram</title>
+  <path fill="#F0EFEA" d="M0 0h600v800H0z"/>
+  <g stroke="#F0EFEA" stroke-width="12" stroke-linejoin="bevel">
+    <path fill="#1F47A3" d="M300 140L560 400L300 400z"/>
+    <path fill="#D63820" d="M300 140L300 400L40 400z"/>
+    <path fill="#F2B52E" d="M300 660L170 530L430 530z"/>
+    <path fill="#17191E" d="M560 400L430 530L430 400z"/>
+    <path fill="#F1A79F" d="M300 400L300 530L170 400z"/>
+    <path fill="#1E7D62" d="M300 400L430 400L430 530L300 530z"/>
+    <path fill="#17191E" d="M40 400L170 400L300 530L170 530z"/>
+  </g>
+</svg>

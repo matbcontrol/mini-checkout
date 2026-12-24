@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Split Circle</title>
+  <path fill="#F0EFEA" d="M0 0h600v800H0z"/>
+  <path fill="#17191E" d="M300 70a240 240 0 0 0 0 480z"/>
+  <path fill="#D63820" d="M300 250a240 240 0 0 1 0 480z"/>
+</svg>

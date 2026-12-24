@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Interchange</title>
+  <path fill="#F0EFEA" d="M0 0h600v800H0z"/>
+  <g fill="none" stroke-width="26" stroke-linejoin="round">
+    <path stroke="#F2B52E" d="M60 640H220L380 480V60"/>
+    <path stroke="#1E7D62" d="M540 100H440L160 380V740"/>
+    <path stroke="#1F47A3" d="M60 180H220L460 420V740"/>
+    <path stroke="#D63820" d="M80 60V260L300 480H540"/>
+  </g>
+  <path stroke="#F0EFEA" stroke-width="12" stroke-linecap="round" d="M80 90h0M80 230h0M240 420h0M510 480h0M500 100h0M450 100h0M235 305h0M160 440h0M160 500h0M160 560h0M160 700h0M150 180h0M220 180h0M335 295h0M420 380h0M460 560h0M460 630h0M460 700h0M90 640h0M230 630h0M280 580h0M330 530h0M380 410h0M380 250h0M380 90h0"/>
+  <g fill="#F0EFEA" stroke="#17191E" stroke-width="10">
+    <circle cx="80" cy="180" r="22"/>
+    <circle cx="380" cy="160" r="22"/>
+    <circle cx="290" cy="250" r="22"/>
+    <circle cx="380" cy="340" r="22"/>
+    <circle cx="180" cy="360" r="22"/>
+    <circle cx="380" cy="480" r="22"/>
+    <circle cx="460" cy="480" r="22"/>
+    <circle cx="160" cy="640" r="22"/>
+  </g>
+</svg>

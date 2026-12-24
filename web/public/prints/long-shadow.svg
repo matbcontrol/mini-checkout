@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Long Shadow</title>
+  <path fill="#F0EFEA" d="M0 0h600v800H0z"/>
+  <path fill="#17191E" d="M326.1 143.9L600 417.9V800H557.9L113.9 356.1z"/>
+  <circle cx="220" cy="250" r="150" fill="#D63820"/>
+</svg>

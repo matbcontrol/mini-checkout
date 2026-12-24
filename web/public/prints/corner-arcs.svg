@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Corner Arcs</title>
+  <path fill="#F0EFEA" d="M0 0h600v800H0z"/>
+  <circle cy="800" r="770" fill="#1F47A3"/>
+  <circle cy="800" r="640" fill="#F0EFEA"/>
+  <circle cy="800" r="606" fill="#17191E"/>
+  <circle cy="800" r="504" fill="#F0EFEA"/>
+  <circle cy="800" r="470" fill="#F1A79F"/>
+  <circle cy="800" r="394" fill="#F0EFEA"/>
+  <circle cy="800" r="360" fill="#D63820"/>
+  <circle cy="800" r="306" fill="#F0EFEA"/>
+  <circle cy="800" r="272" fill="#1F47A3"/>
+  <circle cy="800" r="236" fill="#F0EFEA"/>
+  <circle cy="800" r="202" fill="#F2B52E"/>
+</svg>

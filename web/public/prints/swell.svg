@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <title>Swell</title>
+  <path fill="#F0EFEA" d="M0 0h600v800H0z"/>
+  <path fill="#F1A79F" d="M0 130H600V800H0z"/>
+  <path fill="#F0EFEA" d="M0 214q50 -2.1 100 0t100 0 100 0 100 0 100 0 100 0V800H0z"/>
+  <path fill="#1F47A3" d="M0 298q50 -8.4 100 0t100 0 100 0 100 0 100 0 100 0V800H0z"/>
+  <path fill="#F0EFEA" d="M0 382q50 -18.9 100 0t100 0 100 0 100 0 100 0 100 0V800H0z"/>
+  <path fill="#17191E" d="M0 466q50 -33.6 100 0t100 0 100 0 100 0 100 0 100 0V800H0z"/>
+  <path fill="#F0EFEA" d="M0 550q50 -52.5 100 0t100 0 100 0 100 0 100 0 100 0V800H0z"/>
+  <path fill="#1F47A3" d="M0 634q50 -75.6 100 0t100 0 100 0 100 0 100 0 100 0V800H0z"/>
+  <path fill="#17191E" d="M0 718q50 -102.9 100 0t100 0 100 0 100 0 100 0 100 0V800H0z"/>
+</svg>
